@@ -11,13 +11,6 @@ class fifo_env extends uvm_env;
 
     fifo_agent      agent;
     fifo_scoreboard scoreboard;
-
-    // Old version:
-    //
-    // fifo_agent      agent;
-    // fifo_scoreboard scoreboard;
-    //
-    // New component:
     fifo_coverage    coverage;
 
 
@@ -38,8 +31,6 @@ class fifo_env extends uvm_env;
 
         agent      = fifo_agent     ::type_id::create("agent",      this);
         scoreboard = fifo_scoreboard::type_id::create("scoreboard", this);
-
-        // New version:
         coverage   = fifo_coverage  ::type_id::create("coverage",   this);
     endfunction
 
