@@ -48,8 +48,6 @@ class fifo_env extends uvm_env;
         super.connect_phase(phase);
 
         agent.monitor.ap.connect(scoreboard.analysis_imp);
-
-        // New connection:
         agent.monitor.ap.connect(coverage.analysis_export);
     endfunction
 
