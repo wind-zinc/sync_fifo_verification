@@ -13,13 +13,7 @@ package fifo_pkg;
 
     `include "fifo_transaction.sv"
     `include "fifo_sequence.sv"
-
-    // Old version:
-    // `include "fifo_sequence.sv"
-    // `include "fifo_sequencer.sv"
-    // New version: runtime reset sequence is added before tests.
     `include "fifo_runtime_reset_sequence.sv"
-
     `include "fifo_sequencer.sv"
     `include "fifo_driver.sv"
     `include "fifo_monitor.sv"
@@ -28,8 +22,6 @@ package fifo_pkg;
     `include "fifo_agent.sv"
     `include "fifo_env.sv"
     `include "fifo_base_test.sv"
-
-    // New directed test.
     `include "fifo_runtime_reset_test.sv"
 
 endpackage
