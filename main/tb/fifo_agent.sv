@@ -5,16 +5,6 @@ class fifo_agent extends uvm_agent;
 
     `uvm_component_utils(fifo_agent)
 
-    // ============================================================
-    // Old version:
-    //
-    // fifo_sequencer sequencer;
-    // fifo_driver    driver;
-    //
-    // New version:
-    //   Add monitor.
-    // ============================================================
-
     fifo_sequencer sequencer;
     fifo_driver    driver;
     fifo_monitor   monitor;
@@ -34,12 +24,7 @@ class fifo_agent extends uvm_agent;
 
     function void build_phase(uvm_phase phase);
         super.build_phase(phase);
-
-        // Old version:
-        //
-        // sequencer = fifo_sequencer::type_id::create("sequencer", this);
-        // driver    = fifo_driver   ::type_id::create("driver",    this);
-
+        
         sequencer = fifo_sequencer::type_id::create("sequencer", this);
         driver    = fifo_driver   ::type_id::create("driver",    this);
         monitor   = fifo_monitor  ::type_id::create("monitor",   this);
