@@ -17,6 +17,7 @@ The verification environment includes:
 ## DUT Behavior
 
 | Scenario                          | Expected behavior                                    |
+|---|---|
 | `wr_en && !full`                  | Write is accepted                                    |
 | `rd_en && !empty`                 | Read is accepted                                     |
 | Empty + read                      | Read is rejected; FIFO remains empty                 |
