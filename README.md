@@ -64,6 +64,7 @@ FAIL  : 0
 ### Representative coverage (`DATA_WIDTH=8`, `DEPTH=10`)
 
 | Metric                  | Result  |
+|---|---|
 | Functional coverage     | 100.00% |
 | DUT code coverage score | 96.46%  |
 | Line coverage           | 94.12%  |
